@@ -1,0 +1,5 @@
+﻿# Temp / local
+*.log
+*.json
+.env
+.env.*
